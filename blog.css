@@ -1,0 +1,1072 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* ============================================
+   RESET E CONFIGURAÇÕES GLOBAIS - CORRIGIDO
+   ============================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+}
+
+body {
+    background-color: #F8F5F0;
+    font-family: "Montserrat", sans-serif;
+    line-height: 1.6;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+/* ============================================
+   CABEÇALHO PRINCIPAL - LARGURA TOTAL
+   ============================================ */
+
+.cabecalho {
+    width: 100%;
+    background-color: #FFF7E3;
+    border-bottom: 2px solid #465640;
+}
+
+.cabecalho-div-login {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    background-color: #FFF7E3;
+}
+
+/* LOGO - CORRIGIDA */
+.imgLogo {
+    width: 120px;
+    height: auto;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+.imgLogo:hover {
+    transform: scale(1.05);
+}
+
+.icon-login {
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    transition: transform 0.3s ease;
+}
+
+.icon-login:hover {
+    transform: scale(1.1);
+}
+
+.user-solid {
+    width: 35px;
+    height: 35px;
+}
+
+/* ============================================
+   NAVBAR - LARGURA TOTAL
+   ============================================ */
+
+header {
+    width: 100%;
+    background-color: #465640;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+header .container {
+    width: 100%;
+    padding: 0 60px;
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    margin: 0;
+    padding: 18px 0;
+}
+
+header nav ul li {
+    position: relative;
+}
+
+header nav ul li a {
+    color: #FFF7E3;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: 600;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+    padding: 10px 20px;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+    display: block;
+}
+
+header nav ul li a:hover {
+    background-color: #5E7153;
+    color: #CCB487;
+    transform: translateY(-2px);
+}
+
+/* ============================================
+   SEÇÃO HERO - LARGURA TOTAL
+   ============================================ */
+
+.hero {
+    width: 100%;
+    background-color: #465640;
+    color: white;
+    padding: 80px 60px;
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.hero .container {
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    font-weight: 700;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.hero p {
+    font-size: 1.3rem;
+    margin-bottom: 30px;
+    opacity: 0.95;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.hero button,
+#btnSaibaMais {
+    background-color: #CCB487;
+    color: #465640;
+    border: none;
+    padding: 15px 40px;
+    font-size: 17px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.hero button:hover,
+#btnSaibaMais:hover {
+    background-color: #D6BE92;
+    transform: scale(1.08);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* ============================================
+   CONTAINER PARA CONTEÚDO INTERNO
+   ============================================ */
+
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 60px;
+}
+
+/* ============================================
+   SEÇÕES DE CONTEÚDO
+   ============================================ */
+
+.destaques,
+.noticias {
+    margin: 60px auto;
+    max-width: 1400px;
+    padding: 0 60px;
+}
+
+.destaques h2,
+.noticias h2,
+.novidades h2 {
+    font-size: 2.5rem;
+    color: #465640;
+    margin-bottom: 40px;
+    text-align: left;
+    font-weight: 700;
+}
+
+/* ============================================
+   CARDS - MELHORADOS
+   ============================================ */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.card {
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.card h3 {
+    padding: 20px 25px 12px;
+    color: #465640;
+    font-size: 1.25rem;
+    line-height: 1.4;
+    font-weight: 600;
+}
+
+.card p {
+    padding: 0 25px 20px;
+    color: #666;
+    line-height: 1.7;
+    flex-grow: 1;
+    font-size: 0.95rem;
+}
+
+.card button {
+    margin: 0 25px 25px;
+    background-color: #465640;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+    font-size: 15px;
+}
+
+.card button:hover {
+    background-color: #5E7153;
+}
+
+.btn-mais {
+    background-color: #CCB487;
+    color: #465640;
+    border: none;
+    padding: 15px 40px;
+    font-size: 17px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 30px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.btn-mais:hover {
+    background-color: #D6BE92;
+    transform: scale(1.05);
+}
+
+/* ============================================
+   SEÇÃO NOVIDADES - LARGURA TOTAL
+   ============================================ */
+
+.novidades {
+    width: 100%;
+    background-color: #E8E4DF;
+    padding: 60px;
+    margin: 60px 0;
+}
+
+.novidades h2 {
+    color: #465640;
+    margin-bottom: 30px;
+    max-width: 1400px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.novidades-content {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    background-color: white;
+    border-radius: 12px;
+    padding: 40px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.novidades-content img {
+    width: 45%;
+    max-width: 500px;
+    border-radius: 10px;
+    object-fit: cover;
+    height: 350px;
+}
+
+.texto-novidades {
+    flex: 1;
+    text-align: left;
+}
+
+.texto-novidades h3 {
+    color: #465640;
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    line-height: 1.3;
+    font-weight: 700;
+}
+
+.texto-novidades p {
+    color: #555;
+    line-height: 1.9;
+    font-size: 1.05rem;
+}
+
+/* ============================================
+   FOOTER - LARGURA TOTAL COM ALINHAMENTO À ESQUERDA
+   ============================================ */
+
+.footer {
+    width: 100%;
+    background-color: #465640;
+    margin-top: 80px;
+    padding: 50px 60px 25px;
+    color: white;
+}
+
+.footer-sub {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px;
+}
+
+/* ENTRE EM CONTATO - ALINHADO À ESQUERDA */
+.footer-children {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 25px;
+}
+
+.entre-em-contato {
+    font-size: 1.9rem;
+    font-weight: 700;
+    line-height: 1.2;
+    text-align: left;
+    color: white;
+}
+
+.entre-em-contato p {
+    margin: 0;
+}
+
+/* ÍCONES DAS REDES SOCIAIS - ORGANIZADOS HORIZONTALMENTE */
+.logo-rede {
+    display: flex;
+    gap: 18px;
+    align-items: center;
+}
+
+.facebook,
+.instagram,
+.whatsaap,
+.linkedin {
+    background-color: white;
+    width: 42px;
+    height: 42px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+}
+
+.facebook:hover,
+.instagram:hover,
+.whatsaap:hover,
+.linkedin:hover {
+    transform: translateY(-3px) scale(1.1);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+    background-color: #CCB487;
+}
+
+.facebook img,
+.instagram img,
+.whatsaap img,
+.linkedin img {
+    width: 20px;
+    height: 20px;
+}
+
+/* IMAGEM DO GADO - DIREITA */
+.img-gado {
+    display: flex;
+    align-items: center;
+}
+
+.img-gado img {
+    width: 200px;
+    height: auto;
+    object-fit: contain;
+}
+
+/* DIVISÓRIA */
+.divis {
+    width: 100%;
+    margin: 20px 0;
+}
+
+.divisao {
+    border: none;
+    height: 1px;
+    background-color: rgba(255, 255, 255, 0.3);
+    width: 100%;
+}
+
+/* COPYRIGHT */
+.footer center {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 14px;
+    padding: 15px 0 0;
+}
+
+/* ============================================
+   CÓDIGO ORIGINAL MANTIDO
+   ============================================ */
+
+.area {
+    position: relative;
+    height: 65px;
+}
+
+.campoCadastro {
+    width: 275px;
+    height: 35px;
+    padding-left: 5px;
+    background-color: #CCB487;
+    color: #465640;
+    border-radius: 5px;
+    font-weight: bold;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    margin-left: 5%;
+}
+
+input:focus {
+    outline: none;
+    box-shadow: 0 0 8px rgba(100, 150, 255, 0.6);
+    border-color: #465640;
+}
+
+.input {
+    position: absolute;
+    transition: 0.1s ease;
+    outline: none;
+    z-index: 1111;
+}
+
+select {
+    position: absolute;
+    transition: 0.1s ease;
+    outline: none;
+    z-index: 1111;
+}
+
+select:focus {
+    outline: none;
+    box-shadow: 0 0 8px rgba(100, 150, 255, 0.6);
+    border-color: #465640;
+}
+
+.input:focus+.labelline,
+.input:valid+.labelline {
+    background-color: #465640;
+    padding: 0 8px;
+    border-radius: 2px;
+    font-weight: bold;
+    font-size: small;
+    z-index: 1111;
+    transform: translate(2px, -8.5px) scale(0.88);
+}
+
+.labelline {
+    font-size: 14px;
+    position: absolute;
+    padding: 9px;
+    transition: 0.2s ease;
+    color: #ebddba;
+    font-weight: bold;
+    margin-left: 5%;
+}
+
+.cadastroBox1 {
+    display: flex;
+    align-items: center;
+    height: 100px;
+    margin-left: 2%;
+}
+
+.cadastroBox form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.ApiClima {
+    margin-top: 5%;
+}
+
+.weather-info {
+    margin-top: 20px;
+    font-size: 1.2em;
+}
+
+.error {
+    color: red;
+}
+
+#clock {
+    font-size: 2em;
+    margin-top: 20px;
+    font-weight: bold;
+    color: #333;
+}
+
+#greeting {
+    font-size: 1.5em;
+    margin-top: 20px;
+    font-weight: bold;
+    color: #333;
+}
+
+.b3 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 300px 0 200px 0;
+    margin-top: 20%;
+}
+
+.menu {
+    background-color: #465640;
+    height: 50px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    margin-bottom: 5%;
+}
+
+.menu p {
+    color: white;
+    font-size: 25px;
+    margin-left: 35%;
+}
+
+.menu img {
+    margin-left: 6%;
+}
+
+.animacao hr {
+    transform: rotate(90deg);
+    border: #cecece 0.5px solid;
+    width: 50px;
+}
+
+.circulo {
+    width: 15px;
+    height: 15px;
+    background-color: #465640;
+    border-radius: 50%;
+    margin: 40px 0;
+}
+
+.b3 img {
+    position: absolute;
+}
+
+.b3 input {
+    position: relative;
+    margin-right: 44%;
+    margin-top: 10%;
+}
+
+.btnImg3_saibaMais {
+    width: 8%;
+    padding: 0.6%;
+    background-color: #5E7153;
+    color: #ffffff;
+    border-radius: 15px;
+    font-size: 100%;
+    font-weight: bold;
+    border: none;
+}
+
+.btnImg3_saibaMais:hover {
+    padding: 0.9%;
+    width: 10%;
+    transition: ease 0.5s;
+}
+
+.menu-lateral {
+    position: fixed;
+    top: 0;
+    left: -250px;
+    width: 250px;
+    height: 100%;
+    background-color: #465640;
+    padding-top: 20px;
+    transition: 0.3s;
+    z-index: 999;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.3);
+}
+
+.menu-lateral ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    text-align: left;
+}
+
+.menu-lateral ul li {
+    padding: 25px 20px;
+}
+
+.menu-lateral ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.weather-section {
+    max-width: 400px;
+    margin: 30px auto;
+    background: #b7c7b4;
+    padding: 20px 25px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+.weather-section h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.weather-section form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.weather-section input[type="text"] {
+    flex-grow: 1;
+    padding: 10px 15px;
+    border-radius: 8px;
+    border: 1.5px solid #465640;
+    font-size: 1rem;
+    outline: none;
+}
+
+.weather-section button {
+    background-color: #465640;
+    border: none;
+    color: white;
+    padding: 0 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1.1rem;
+}
+
+.weather-header {
+    display: block;
+    margin-bottom: 6%;
+    background-color: #465640;
+    color: white;
+    padding: 40px 60px;
+    text-align: left;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.weather-header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 8px;
+    font-weight: 700;
+    margin-left: 3%;
+}
+
+.weather-header h3 {
+    font-weight: 400;
+    font-size: 1.3rem;
+    margin-bottom: 25px;
+    opacity: 0.9;
+    margin-left: 3%;
+}
+
+.weather-cards {
+    display: flex;
+    justify-content: center;
+    gap: 95px;
+    margin: 40px auto;
+    flex-wrap: wrap;
+}
+
+.weather-card {
+    min-width: 380px;
+    max-width: 380px;
+    background-color: #f4f6f8;
+    border-radius: 12px;
+    padding: 55px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.fechar-menu {
+    background-color: transparent;
+    border: none;
+    color: white;
+    font-size: 18px;
+    margin-left: 15px;
+    margin-bottom: 20px;
+    cursor: pointer;
+}
+
+.cabecalho-icone {
+    cursor: pointer;
+}
+
+.pesquisa {
+    width: 100%;
+    height: 32px;
+    border-radius: 8px;
+    border: solid 1px #465640;
+    font-size: 15px;
+    color: #5E7153;
+    font-weight: 600;
+}
+
+.lupa {
+    position: absolute;
+    padding: 8px;
+    border-radius: 8px;
+    background-color: #465640;
+}
+
+.dashboard {
+    height: calc(100vh - 15vh);
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 5% 0;
+}
+
+.dashboard-children {
+    width: 50%;
+    background-color: #465640;
+    display: flex;
+    flex-direction: column;
+    border-radius: 5px;
+    padding: 120px 0 100px;
+}
+
+.botaoContainer {
+    display: flex;
+    width: 100%;
+    margin-left: 20%;
+}
+
+.botaoEnviar {
+    background-color: #465640;
+    color: #ebddba;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 25px;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-left: 3%;
+}
+
+.botaoEnviar:hover {
+    background-color: #5E7153;
+}
+
+.registro-rodizio,
+.registro-estoque,
+.regitro-piquetes,
+.registro-sensores,
+.registro-metros,
+.registro-bebedouros,
+.registro-comedouros,
+.registro-gado {
+    height: 130px;
+    width: 180px;
+    border-radius: 5px;
+    background-color: #ebddba;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 8px;
+}
+
+.registro-gado {
+    background-color: #D2B887;
+}
+
+.registro-fileira2,
+.registro-fileira1 {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 10px;
+    width: 90%;
+}
+
+.registro-graficos {
+    width: 89%;
+    height: 45%;
+    background-color: #ebddba;
+    border-radius: 5px;
+}
+
+.colorh1 {
+    height: 50%;
+    color: white;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    font-size: 50px;
+}
+
+.registro-gado-dado {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 50%;
+    width: 100%;
+}
+
+.registro-comedouros {
+    background-color: #D6BE92;
+}
+
+.registro-bebedouros {
+    background-color: #E8D8B4;
+}
+
+.registro-metros {
+    background-color: #F1E4C3;
+}
+
+.registro-sensores {
+    background-color: #f5e8ce;
+}
+
+.regitro-piquetes {
+    background-color: #E8D8B4;
+}
+
+.registro-estoque {
+    background-color: #D6BE92;
+}
+
+.registro-rodizio {
+    background-color: #E8D8B4;
+}
+
+.colorh1-sensor {
+    color: rgb(204, 180, 135);
+    height: 50%;
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+
+.colorh3 {
+    color: white;
+}
+
+.titulo-consulta {
+    width: 800px;
+    margin-bottom: 5%;
+    display: flex;
+    align-items: center;
+}
+
+.numero {
+    font-size: 40px;
+    margin-right: 10px;
+}
+
+.texto {
+    font-size: 20px;
+}
+
+.quantidade {
+    display: flex;
+    color: white;
+    font-weight: bold;
+    align-items: center;
+}
+
+.item-animal {
+    background-color: #d2b886;
+    height: 45px;
+    border-radius: 6px;
+    margin-bottom: 10px;
+    padding: 10px;
+}
+
+.painel-topo {
+    display: flex;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    justify-content: space-around;
+    padding: 20px;
+    background-color: #d2b886;
+    align-items: center;
+}
+
+.lista-animais {
+    height: 100%;
+    padding: 30px;
+    background-color: #f5e8ce;
+    border-bottom-left-radius: 20px;
+}
+
+.icone-lupa {
+    background-color: transparent;
+}
+
+/* ============================================
+   RESPONSIVIDADE
+   ============================================ */
+
+@media (max-width: 1024px) {
+    .cabecalho-div-login {
+        padding: 20px 40px;
+    }
+
+    header .container {
+        padding: 0 40px;
+    }
+
+    .hero {
+        padding: 60px 40px;
+    }
+
+    .destaques,
+    .noticias {
+        padding: 0 40px;
+    }
+
+    .novidades {
+        padding: 60px 40px;
+    }
+
+    .novidades-content {
+        flex-direction: column;
+    }
+
+    .novidades-content img {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .footer {
+        padding: 40px 40px 20px;
+    }
+
+    .footer-sub {
+        flex-direction: column;
+        gap: 30px;
+        align-items: flex-start;
+    }
+
+    header nav ul {
+        gap: 30px;
+    }
+
+    header nav ul li a {
+        font-size: 15px;
+        padding: 8px 15px;
+    }
+}
+
+@media (max-width: 768px) {
+    .imgLogo {
+        width: 100px;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    header nav ul {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 0;
+    }
+
+    .cabecalho-div-login {
+        padding: 15px 20px;
+    }
+
+    .footer {
+        padding: 30px 20px 15px;
+    }
+}
+
+@media (max-width: 1617px) and (min-width: 1100px) {
+    .cabecalho-children {
+        width: 3%;
+        height: 130px;
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        background-color: #5E7153;
+    }
+
+    .dashboard-children {
+        width: 70%;
+    }
+
+    .colorh1 {
+        font-size: 30px;
+    }
+}
